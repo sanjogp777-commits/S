@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sanjog",
+  "description": "Free Fire Sensitivity \u0026 Headshot Enhancement Panel, Custom Hologram Crosshair Overlay, Anti-Ban Protection Shield \u0026 Performance Booster for Realme Pad 2 Lite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
